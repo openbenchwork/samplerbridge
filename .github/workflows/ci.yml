@@ -1,0 +1,66 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: offline unit + gate freshness + build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked environment
+        run: uv sync --locked
+      - name: Lint
+        run: uv run ruff check .
+      - name: Offline tests
+        run: uv run pytest -q -m "not live"
+      - name: Gate freshness check
+        run: uv run python experiments/check_gate.py --check
+      - name: Build wheel and sdist
+        run: uv build
+
+  live:
+    name: native build + identity + live evidence + tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Install native build and binutils tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake g++ make binutils
+      - name: Sync locked environment
+        run: uv sync --locked
+      - name: Build pinned native harness and verify identities
+        run: |
+          uv run python experiments/build_native.py
+          uv run python experiments/verify_native.py
+      - name: Regenerate all evidence from real native runs
+        run: |
+          uv run python experiments/run_native.py
+          uv run python experiments/run_mechanisms.py
+          uv run python experiments/run_reference.py
+          uv run python experiments/run_translation.py
+          uv run python experiments/run_limitations.py
+          uv run python experiments/check_gate.py
+      - name: Verify reports are deterministic and fresh
+        run: |
+          git diff --exit-code -- reports/
+          uv run python experiments/check_gate.py --check
+      - name: Full test suite (offline + live native tests)
+        run: uv run pytest -q

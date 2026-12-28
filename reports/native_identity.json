@@ -1,0 +1,229 @@
+{
+  "all_checks_passed": true,
+  "gate_native": "transformers-logits-processors + compiled llama.cpp sampler harness",
+  "llama_checks": [
+    {
+      "detail": "native_build.json",
+      "id": "build_metadata_exists",
+      "passed": true
+    },
+    {
+      "detail": "f9de435f3b356d0be32198a3db551c100dcf2f6a4c85afb9c0f69a986a422fc0",
+      "id": "llama_tarball_sha256",
+      "passed": true
+    },
+    {
+      "detail": "7b923e60af99239b876f33c192b736623ab573cf",
+      "id": "llama_build_commit",
+      "passed": true
+    },
+    {
+      "detail": "v1.2.0",
+      "id": "llama_build_tag",
+      "passed": true
+    },
+    {
+      "detail": "4ebee0f29e27d356433811f6724959d4d96b89d968f6e38faa3747972bab00d2",
+      "id": "llama_sampler_source_sha256",
+      "passed": true
+    },
+    {
+      "detail": "e2659bfcc2b84af14beba0839be386cac364756e106273a0390de6c27d84c9b8",
+      "id": "llama_header_sha256",
+      "passed": true
+    },
+    {
+      "detail": "native/sb_llama_harness.cpp",
+      "id": "harness_source_matches_build",
+      "passed": true
+    },
+    {
+      "detail": "18d7aad4e568fe944a0103582b0dacc1c389111f48068af89ae8407e92323571",
+      "id": "harness_source_sha256",
+      "passed": true
+    },
+    {
+      "detail": ".runtime/libsb_llama.so",
+      "id": "harness_library_exists",
+      "passed": true
+    },
+    {
+      "detail": ".runtime/libsb_llama.so",
+      "id": "harness_library_hash_matches_build",
+      "passed": true
+    },
+    {
+      "detail": [
+        "libllama.so.1",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "id": "harness_needed_libllama",
+      "passed": true
+    },
+    {
+      "detail": {
+        "missing": []
+      },
+      "id": "harness_undefined_llama_symbols",
+      "passed": true
+    },
+    {
+      "detail": "libllama.so.1.2.0",
+      "id": "libllama_hash_matches_build",
+      "passed": true
+    },
+    {
+      "detail": {
+        "missing": []
+      },
+      "id": "libllama_defined_llama_symbols",
+      "passed": true
+    },
+    {
+      "detail": {
+        "llama_version": "1.2.0-dev"
+      },
+      "id": "llama_library_loads",
+      "passed": true
+    }
+  ],
+  "llama_cpp": {
+    "build_metadata_consistent": true,
+    "commit": "7b923e60af99239b876f33c192b736623ab573cf",
+    "harness_source_sha256": "18d7aad4e568fe944a0103582b0dacc1c389111f48068af89ae8407e92323571",
+    "llama_header_sha256": "e2659bfcc2b84af14beba0839be386cac364756e106273a0390de6c27d84c9b8",
+    "llama_version": "1.2.0-dev",
+    "required_symbols": [
+      "llama_sampler_apply",
+      "llama_sampler_chain_add",
+      "llama_sampler_chain_default_params",
+      "llama_sampler_chain_init",
+      "llama_sampler_free",
+      "llama_sampler_init_dist",
+      "llama_sampler_init_min_p",
+      "llama_sampler_init_temp",
+      "llama_sampler_init_top_k",
+      "llama_sampler_init_top_p"
+    ],
+    "sampler_source_sha256": "4ebee0f29e27d356433811f6724959d4d96b89d968f6e38faa3747972bab00d2",
+    "tag": "v1.2.0",
+    "tarball_sha256": "f9de435f3b356d0be32198a3db551c100dcf2f6a4c85afb9c0f69a986a422fc0"
+  },
+  "transformers": {
+    "all_checks_passed": true,
+    "checks": [
+      {
+        "detail": "4.57.1",
+        "id": "transformers_version",
+        "passed": true
+      },
+      {
+        "detail": "4.57.1",
+        "id": "transformers_version_pin",
+        "passed": true
+      },
+      {
+        "detail": "2.7.1+cpu",
+        "id": "torch_cpu_version",
+        "passed": true
+      },
+      {
+        "detail": null,
+        "id": "torch_cuda_unavailable",
+        "passed": true
+      },
+      {
+        "detail": "2.5.5",
+        "id": "numpy_version",
+        "passed": true
+      },
+      {
+        "detail": "transformers/generation/logits_process.py",
+        "id": "logits_process_module_path",
+        "passed": true
+      },
+      {
+        "detail": "6481506629ff6f021157e893fc64c4e7b5b06a72072771809d679387cb54a4b1",
+        "id": "logits_process_source_sha256",
+        "passed": true
+      },
+      {
+        "detail": "a20024b1e82ed5361a524d238d2197be5407abc91297dd9888c57e8284d63fef",
+        "id": "generation_utils_source_sha256",
+        "passed": true
+      },
+      {
+        "detail": {
+          "file": "logits_process.py",
+          "module": "transformers.generation.logits_process"
+        },
+        "id": "processor_identity:TemperatureLogitsWarper",
+        "passed": true
+      },
+      {
+        "detail": {
+          "file": "logits_process.py",
+          "module": "transformers.generation.logits_process"
+        },
+        "id": "processor_identity:TopKLogitsWarper",
+        "passed": true
+      },
+      {
+        "detail": {
+          "file": "logits_process.py",
+          "module": "transformers.generation.logits_process"
+        },
+        "id": "processor_identity:TopPLogitsWarper",
+        "passed": true
+      },
+      {
+        "detail": {
+          "file": "logits_process.py",
+          "module": "transformers.generation.logits_process"
+        },
+        "id": "processor_identity:MinPLogitsWarper",
+        "passed": true
+      },
+      {
+        "detail": {
+          "calls": 4
+        },
+        "id": "processors_callable_cpu",
+        "passed": true
+      }
+    ],
+    "generation_utils_source_sha256": "a20024b1e82ed5361a524d238d2197be5407abc91297dd9888c57e8284d63fef",
+    "logits_process_source_sha256": "6481506629ff6f021157e893fc64c4e7b5b06a72072771809d679387cb54a4b1",
+    "numpy_version": "2.5.5",
+    "processors": [
+      {
+        "identity_ok": true,
+        "module": "transformers.generation.logits_process",
+        "name": "TemperatureLogitsWarper",
+        "source_file": "transformers/generation/logits_process.py"
+      },
+      {
+        "identity_ok": true,
+        "module": "transformers.generation.logits_process",
+        "name": "TopKLogitsWarper",
+        "source_file": "transformers/generation/logits_process.py"
+      },
+      {
+        "identity_ok": true,
+        "module": "transformers.generation.logits_process",
+        "name": "TopPLogitsWarper",
+        "source_file": "transformers/generation/logits_process.py"
+      },
+      {
+        "identity_ok": true,
+        "module": "transformers.generation.logits_process",
+        "name": "MinPLogitsWarper",
+        "source_file": "transformers/generation/logits_process.py"
+      }
+    ],
+    "torch_version": "2.7.1+cpu",
+    "version": "4.57.1"
+  }
+}

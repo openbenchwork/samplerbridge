@@ -1,0 +1,923 @@
+{
+  "all_detected": true,
+  "by_kind": {
+    "tie": {
+      "cases": 20,
+      "detected_non_equivalent": 20
+    },
+    "unsupported_policy": {
+      "cases": 20,
+      "detected_non_equivalent": 20
+    }
+  },
+  "cases": 40,
+  "criterion": "S5",
+  "detected_non_equivalent": 40,
+  "expected_cases": 40,
+  "incorrectly_claimed_equivalence": 0,
+  "results": [
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=4, top_k=2, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            2
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 3,
+        "tv_distance": 0.1283312663435936
+      },
+      "id": "limitation-tie-00",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=5, top_k=2, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            4
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 3,
+        "tv_distance": 0.13013995438814163
+      },
+      "id": "limitation-tie-01",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=5, top_k=2, tied=3",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 2,
+          "transformers_only": [
+            1,
+            4
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 4,
+        "tv_distance": 0.23174253106117249
+      },
+      "id": "limitation-tie-02",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=6, top_k=2, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            5
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 3,
+        "tv_distance": 0.1330406740307808
+      },
+      "id": "limitation-tie-03",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=6, top_k=2, tied=3",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 2,
+          "transformers_only": [
+            3,
+            5
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 4,
+        "tv_distance": 0.2383507862687111
+      },
+      "id": "limitation-tie-04",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=6, top_k=3, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 3,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            1
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 4,
+        "tv_distance": 0.10702736303210258
+      },
+      "id": "limitation-tie-05",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=7, top_k=3, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 3,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            0
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 4,
+        "tv_distance": 0.10933138430118561
+      },
+      "id": "limitation-tie-06",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=7, top_k=3, tied=3",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 3,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 2,
+          "transformers_only": [
+            0,
+            4
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 5,
+        "tv_distance": 0.19914471358060837
+      },
+      "id": "limitation-tie-07",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=8, top_k=2, tied=3",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 2,
+          "transformers_only": [
+            0,
+            7
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 4,
+        "tv_distance": 0.2523558810353279
+      },
+      "id": "limitation-tie-08",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=8, top_k=3, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 3,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            2
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 4,
+        "tv_distance": 0.11347182840108871
+      },
+      "id": "limitation-tie-09",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=8, top_k=4, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 4,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            2
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 5,
+        "tv_distance": 0.07322010025382042
+      },
+      "id": "limitation-tie-10",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=10, top_k=2, tied=4",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 3,
+          "transformers_only": [
+            0,
+            3,
+            4
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 5,
+        "tv_distance": 0.3106904923915863
+      },
+      "id": "limitation-tie-11",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=10, top_k=3, tied=3",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 3,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 2,
+          "transformers_only": [
+            4,
+            7
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 5,
+        "tv_distance": 0.18559452518820763
+      },
+      "id": "limitation-tie-12",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=10, top_k=4, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 4,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            2
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 5,
+        "tv_distance": 0.07691594585776329
+      },
+      "id": "limitation-tie-13",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=12, top_k=2, tied=3",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 2,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 2,
+          "transformers_only": [
+            9,
+            11
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 4,
+        "tv_distance": 0.23791762068867683
+      },
+      "id": "limitation-tie-14",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=12, top_k=3, tied=4",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 3,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 3,
+          "transformers_only": [
+            6,
+            8,
+            9
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 6,
+        "tv_distance": 0.26350046694278717
+      },
+      "id": "limitation-tie-15",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=12, top_k=5, tied=2",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 5,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 1,
+          "transformers_only": [
+            11
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 6,
+        "tv_distance": 0.06366004049777985
+      },
+      "id": "limitation-tie-16",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=16, top_k=3, tied=5",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 3,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 4,
+          "transformers_only": [
+            2,
+            8,
+            14,
+            15
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 7,
+        "tv_distance": 0.331924632191658
+      },
+      "id": "limitation-tie-17",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=16, top_k=4, tied=3",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 4,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 2,
+          "transformers_only": [
+            4,
+            13
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 6,
+        "tv_distance": 0.1533878855407238
+      },
+      "id": "limitation-tie-18",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "top-k tie at boundary: vocab=20, top_k=4, tied=4",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "best_order_label": "TKPM",
+        "detection": "native_24_order_validation",
+        "llama_support_size": 4,
+        "orders_evaluated": 24,
+        "support_diff": {
+          "llama_only": [],
+          "symmetric_difference": 3,
+          "transformers_only": [
+            1,
+            18,
+            19
+          ]
+        },
+        "tie_at_top_k_boundary": true,
+        "transformers_support_size": 7,
+        "tv_distance": 0.21725809201598167
+      },
+      "id": "limitation-tie-19",
+      "kind": "tie",
+      "reason": "top_k_tie_breaking_mismatch",
+      "reasons": [
+        "top_k_tie_breaking_mismatch"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 0: ['temperature', 'top_p', 'transformers_processors', 'typical_p']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-00",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:transformers_processors",
+      "reasons": [
+        "unsupported_policy_key:transformers_processors",
+        "unsupported_policy_key:typical_p",
+        "transformers_processor_outside_core:typical_p"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 1: ['epsilon_cutoff', 'transformers_processors']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-01",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:epsilon_cutoff",
+      "reasons": [
+        "unsupported_policy_key:epsilon_cutoff",
+        "unsupported_policy_key:transformers_processors",
+        "transformers_processor_outside_core:epsilon_cutoff"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 2: ['eta_cutoff', 'transformers_processors']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-02",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:eta_cutoff",
+      "reasons": [
+        "unsupported_policy_key:eta_cutoff",
+        "unsupported_policy_key:transformers_processors",
+        "transformers_processor_outside_core:eta_cutoff"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 3: ['repetition_penalty']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-03",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:repetition_penalty",
+      "reasons": [
+        "unsupported_policy_key:repetition_penalty"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 4: ['no_repeat_ngram_size']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-04",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:no_repeat_ngram_size",
+      "reasons": [
+        "unsupported_policy_key:no_repeat_ngram_size"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 5: ['transformers_processors']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-05",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:transformers_processors",
+      "reasons": [
+        "unsupported_policy_key:transformers_processors",
+        "transformers_processor_outside_core:sequence_bias"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 6: ['encoder_repetition_penalty', 'transformers_processors']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-06",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:encoder_repetition_penalty",
+      "reasons": [
+        "unsupported_policy_key:encoder_repetition_penalty",
+        "unsupported_policy_key:transformers_processors",
+        "transformers_processor_outside_core:encoder_repetition_penalty"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 7: ['suppress_tokens', 'transformers_processors']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-07",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:suppress_tokens",
+      "reasons": [
+        "unsupported_policy_key:suppress_tokens",
+        "unsupported_policy_key:transformers_processors",
+        "transformers_processor_outside_core:suppress_tokens"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 8: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-08",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:xtc"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 9: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-09",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:dry"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 10: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-10",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:top_n_sigma"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 11: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-11",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:temp_ext"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 12: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-12",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:mirostat_v2"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 13: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-13",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:adaptive_p"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 14: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-14",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:penalties"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 15: ['llama_samplers']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-15",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_policy_key:llama_samplers",
+      "reasons": [
+        "unsupported_policy_key:llama_samplers",
+        "llama_sampler_outside_core:logit_bias"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 16: ['temperature', 'top_k']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-16",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_temperature_policy:nonpositive",
+      "reasons": [
+        "unsupported_temperature_policy:nonpositive"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 17: ['min_p', 'temperature']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-17",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_min_p_policy:out_of_range",
+      "reasons": [
+        "unsupported_min_p_policy:out_of_range"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 18: ['temperature', 'top_p']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-18",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_top_p_policy:out_of_range",
+      "reasons": [
+        "unsupported_top_p_policy:out_of_range"
+      ]
+    },
+    {
+      "claimed_exact": false,
+      "description": "unsupported sampler policy case 19: ['temperature', 'top_k']",
+      "detected_non_equivalent": true,
+      "equivalent": false,
+      "evidence": {
+        "detection": "policy_capability_check"
+      },
+      "id": "limitation-unsupported-19",
+      "kind": "unsupported_policy",
+      "reason": "unsupported_top_k_policy:negative",
+      "reasons": [
+        "unsupported_top_k_policy:negative"
+      ]
+    }
+  ],
+  "runtime_versions": {
+    "numpy": "2.5.5",
+    "python": "3.12.13",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.1"
+  },
+  "schema": "samplerbridge.limitations/v1",
+  "tolerance": 1e-05
+}

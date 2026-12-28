@@ -1,0 +1,219 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Execute 2,400 synthetic logit/config pairs through both real sampler implementations (Transformers, llama.cpp), vocab sizes 3-4096",
+      "id": "S1",
+      "observed": {
+        "completed_pairs": 2400,
+        "llama_execution_failures": 0,
+        "max_vocab_size": 4096,
+        "min_vocab_size": 3,
+        "missing_vocab_sizes": [],
+        "native_execution_failures": 0,
+        "pairs": 2400,
+        "transformers_execution_failures": 0,
+        "vocab_sizes": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64,
+          96,
+          128,
+          192,
+          256,
+          384,
+          512,
+          768,
+          1024,
+          1536,
+          2048,
+          3072,
+          4096
+        ]
+      },
+      "passed": true,
+      "threshold": "pairs == 2400, native_execution_failures == 0, vocab 3..4096"
+    },
+    {
+      "description": "Reproduce 3 distinct disagreement mechanisms (temperature/top-p order, temperature/min-p order, top-k ties) with >=20 witnesses each TV>=0.05",
+      "id": "S2",
+      "observed": {
+        "mechanism_count": 3,
+        "minimum_witness_count": 25,
+        "per_mechanism": {
+          "temperature_min_p_order": {
+            "max_tv": 0.5083871241658926,
+            "min_tv": 0.05284244887297973,
+            "present": true,
+            "qualifies": true,
+            "witness_count": 25,
+            "witnesses_tv_ge_0_05": 25
+          },
+          "temperature_top_p_order": {
+            "max_tv": 0.6224056631326675,
+            "min_tv": 0.05763702467083931,
+            "present": true,
+            "qualifies": true,
+            "witness_count": 25,
+            "witnesses_tv_ge_0_05": 25
+          },
+          "top_k_tie_breaking": {
+            "max_tv": 0.2892181947827339,
+            "min_tv": 0.05290801450610161,
+            "present": true,
+            "qualifies": true,
+            "witness_count": 25,
+            "witnesses_tv_ge_0_05": 25
+          }
+        },
+        "qualifying_mechanisms": 3,
+        "required_mechanisms": [
+          "temperature_top_p_order",
+          "temperature_min_p_order",
+          "top_k_tie_breaking"
+        ],
+        "total_witnesses": 75,
+        "witness_threshold": 0.05
+      },
+      "passed": true,
+      "threshold": "mechanisms >= 3, witnesses per mechanism >= 20 at TV >= 0.05"
+    },
+    {
+      "description": "Compare both native implementations to independent numerical references on 300 unambiguous controls each",
+      "id": "S3",
+      "observed": {
+        "computed_max_error": 2.1712497155768062e-07,
+        "computed_passed": 600,
+        "max_error": 2.1712497155768062e-07,
+        "passed": 600,
+        "result_rows": 600,
+        "runtimes": {
+          "llama": {
+            "controls": 300,
+            "max_error": 2.1712497155768062e-07,
+            "max_tv": 2.0222381039158854e-07,
+            "passed": 300
+          },
+          "transformers": {
+            "controls": 300,
+            "max_error": 1.232642339588086e-07,
+            "max_tv": 1.1440923014527371e-07,
+            "passed": 300
+          }
+        },
+        "total_controls": 600
+      },
+      "passed": true,
+      "threshold": "passed == 600, max_error <= 1e-5"
+    },
+    {
+      "description": "Translate 100 order-repairable configs and verify TV <= 1e-5 over 32 held-out tie-free distributions per config",
+      "id": "S4",
+      "observed": {
+        "all_holdout_tie_free": true,
+        "computed_holdout_cases": 3200,
+        "computed_verified_configs": 100,
+        "configs_total": 100,
+        "holdout_cases": 3200,
+        "max_holdout_tv": 7.450580596923828e-08,
+        "result_rows": 100,
+        "tolerance": 1e-05,
+        "verified_configs": 100
+      },
+      "passed": true,
+      "threshold": "verified_configs >= 95, holdout_cases == 3200"
+    },
+    {
+      "description": "Detect all 40 constructed non-equivalent tie/unsupported-policy cases without claiming exact translation",
+      "id": "S5",
+      "observed": {
+        "by_kind": {
+          "tie": {
+            "cases": 20,
+            "detected_non_equivalent": 20
+          },
+          "unsupported_policy": {
+            "cases": 20,
+            "detected_non_equivalent": 20
+          }
+        },
+        "cases": 40,
+        "computed_detected_non_equivalent": 40,
+        "computed_incorrectly_claimed_equivalence": 0,
+        "detected_non_equivalent": 40,
+        "incorrectly_claimed_equivalence": 0,
+        "result_rows": 40
+      },
+      "passed": true,
+      "threshold": "cases == 40, incorrectly_claimed_equivalence == 0"
+    }
+  ],
+  "evidence_sha256": {
+    "limitations.json": "00707ffca5ed36c12ed57ab7195771a2e751eb00163981d9aa3ba159dfc169be",
+    "mechanisms.json": "8bd719d6507ce75c3e9959ec5bb3643c6bc4f3c4b3bcb2b156681d1dd25641d3",
+    "native.json": "6df09ca90506f8877b2ce06cf5a4f1c3f0bbc65f58eaaae5f9ac875d0a53f454",
+    "native_identity.json": "3ba1db6cb478972b487c02e852f76236c960de6de704c307b61b305ba0eec793",
+    "reference.json": "831b35300d6eb5f256009b497bbd111aef1010b85c9c7308474df44feed5c1b2",
+    "translation.json": "3497c16fd0b8e888f1dcd10971996945be4bb954ecfcbaf234c50350c7440977"
+  },
+  "gate_passed": true,
+  "gate_source": "GATE.md (pre-registered, copied from proposals/batch-10-selected.md)",
+  "kill_criteria": [
+    {
+      "description": "Fewer than three independently reproducible disagreement mechanisms",
+      "id": "K1",
+      "observed": {
+        "minimum_witnesses_per_mechanism": 25,
+        "qualifying_mechanisms": 3,
+        "required": 3
+      },
+      "triggered": false
+    },
+    {
+      "description": "Fewer than 95 verified translations",
+      "id": "K2",
+      "observed": {
+        "verified_configs": 100
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any false equivalence claim on the limitation set",
+      "id": "K3",
+      "observed": {
+        "cases": 40,
+        "incorrectly_claimed_equivalence": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "Either native implementation replaced by a handwritten approximation (gate-native identity check)",
+      "id": "K4",
+      "observed": {
+        "all_checks_passed": true,
+        "gate_native": "transformers-logits-processors + compiled llama.cpp sampler harness",
+        "llama_build_metadata_consistent": true,
+        "llama_commit": "7b923e60af99239b876f33c192b736623ab573cf",
+        "llama_tag": "v1.2.0",
+        "llama_version": "1.2.0-dev",
+        "passed_checks": 28,
+        "processors": 4,
+        "torch_version": "2.7.1+cpu",
+        "total_checks": 28,
+        "transformers_all_checks_passed": true,
+        "transformers_version": "4.57.1"
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema": "samplerbridge.gate/v1"
+}
