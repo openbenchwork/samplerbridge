@@ -16,9 +16,11 @@ processors and llama.cpp native samplers. Public repo `openbenchwork/samplerbrid
 - Do not replace either native path with a handwritten approximation. Transformers
   must call real logits processor classes; llama.cpp must load the compiled harness
   linked against real `llama-sampler.cpp`. `verify_native.py` is checked as K4.
-- Keep reports deterministic and path/timestamp-free. Two complete regenerations
-  (including `verify_native.py` and `check_gate.py`) must be byte-identical; CI
-  enforces `git diff --exit-code -- reports/`.
+- Keep reports deterministic and path/timestamp-free. Full regenerations on the
+  same pinned host must be byte-identical. CI rebuilds native, regenerates all
+  reports, and verifies the fresh gate passes plus tests; across heterogeneous CPUs
+  low-order float32 TV bits (~1e-8) may differ while all thresholds/counts stay
+  stable.
 - Runtime downloads/builds live only under ignored `.runtime/` (pinned llama.cpp
   tarball verified by SHA-256, source/output hashes pinned in `pins.py`). Never commit
   `.runtime/`, `.venv/`, or built libraries.

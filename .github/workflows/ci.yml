@@ -46,6 +46,8 @@ jobs:
           sudo apt-get install -y cmake g++ make binutils
       - name: Sync locked environment
         run: uv sync --locked
+      - name: Gate freshness check on checked-in evidence
+        run: uv run python experiments/check_gate.py --check
       - name: Build pinned native harness and verify identities
         run: |
           uv run python experiments/build_native.py
@@ -57,10 +59,9 @@ jobs:
           uv run python experiments/run_reference.py
           uv run python experiments/run_translation.py
           uv run python experiments/run_limitations.py
-          uv run python experiments/check_gate.py
-      - name: Verify reports are deterministic and fresh
+      - name: Verify regenerated evidence is fresh and passes the gate
         run: |
-          git diff --exit-code -- reports/
+          uv run python experiments/check_gate.py
           uv run python experiments/check_gate.py --check
       - name: Full test suite (offline + live native tests)
         run: uv run pytest -q

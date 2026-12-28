@@ -143,9 +143,14 @@ reports fail closed (all criteria fail, all kill checks trigger).
 - All generators use fixed seeds via SHA-256-derived `stable_seed`; JSON is written
   sorted/indented with no timestamps, PIDs, or local paths. Native identity report
   stores pinned hashes/checks, not machine-specific built-library hashes.
-- Two complete local regenerations including `verify_native.py` and `check_gate.py`
-  produced byte-identical reports; CI reruns the build/identity/experiments/tests and
-  enforces `git diff --exit-code -- reports/` plus `check_gate.py --check`.
+- Two complete local regenerations on the pinned host (including `verify_native.py`
+  and `check_gate.py`) produced byte-identical reports. Across heterogeneous CI
+  runner CPUs, raw float32 probability/TV values can differ at the ~1e-8 level even
+  though all counts, criterion outcomes, and thresholds are stable; therefore CI
+  rebuilds the native harness, reruns every experiment script, and verifies that the
+  regenerated evidence produces a fresh, passing gate (`check_gate.py` and
+  `check_gate.py --check`) plus full tests, without demanding cross-runner byte
+  identity of low-order float bits.
 
 ## Limitations and non-claims
 

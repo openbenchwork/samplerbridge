@@ -27,5 +27,5 @@ Initial public release.
   TV ≥0.05; S3 600/600 controls max error 2.171e-7; S4 100/100 configs, 3,200
   holdouts max TV 7.45e-8; S5 40/40 detected, 0 false equivalence claims; K1–K4
   clear; 28/28 native identity checks.
-- 25 tests (17 offline + 8 live), CI offline + live jobs with deterministic report
-  regeneration, README and methodology docs.
+- 25 tests (17 offline + 8 live), CI offline + live jobs (native build, identity,
+  regenerated gate verification, full tests), README and methodology docs.

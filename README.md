@@ -114,7 +114,7 @@ uv build
 # or: make gate
 ```
 
-Reports contain no timestamps or local absolute paths and regenerate byte-identically in the pinned environment; CI reruns every script and checks `git diff --exit-code -- reports/` plus gate freshness.
+Reports contain no timestamps or local absolute paths and regenerate byte-identically on a fixed pinned host/CPU. Because raw float32 TV values can differ in low-order bits (~1e-8) across heterogeneous runner CPUs, CI builds the native harness, regenerates every report from real runs, confirms the resulting gate is fresh and passing, and runs all tests (outcomes and thresholds are stable; checked-in evidence is from the pinned local run).
 
 Repository layout:
 
